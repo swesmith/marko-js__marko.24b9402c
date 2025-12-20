@@ -1,0 +1,15 @@
+{
+  "vars": {
+    "props": {
+      "$_": "t",
+      "$init": "o",
+      "$$item_content__mult__OR__item": "e",
+      "$$item_content__mult": "r",
+      "$$item_content__setup": "_",
+      "$$mult_closure": "c",
+      "$$mult__script": "m",
+      "$$mult": "n",
+      "$$mult__closure": "s"
+    }
+  }
+}

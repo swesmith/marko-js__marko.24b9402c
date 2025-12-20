@@ -1,0 +1,14 @@
+CompileErrors: 
+    at __tests__/template.marko:3:11
+      1 | $ const a = 1;
+      2 | $ const b = 2;
+    > 3 | <div a=(a b) b=(a b)/>
+        |           ^ Unexpected token, expected ","
+      4 |
+
+    at __tests__/template.marko:3:19
+      1 | $ const a = 1;
+      2 | $ const b = 2;
+    > 3 | <div a=(a b) b=(a b)/>
+        |                   ^ Unexpected token, expected ","
+      4 |

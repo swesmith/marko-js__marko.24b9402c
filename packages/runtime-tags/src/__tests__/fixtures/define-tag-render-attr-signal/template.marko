@@ -1,0 +1,9 @@
+<let/x=1 />
+<define/MyTag|{number}|>
+  <div>${number}</div>
+</define>
+
+<MyTag number=x />
+<button onClick() { x++; }>
+  ${x}
+</button>

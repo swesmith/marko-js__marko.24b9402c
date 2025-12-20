@@ -1,0 +1,5 @@
+{
+  "main": "../src/translator.js",
+  "types": "index.d.ts",
+  "main:override": "../dist/translator.js"
+}

@@ -1,0 +1,6 @@
+CompileError: 
+    at __tests__/template.marko:1:2
+    > 1 | <if>
+        |  ^^ Invalid '<if>' tag, expected arguments like '<if(test)>'.
+      2 |   Test
+      3 | </if>

@@ -1,0 +1,6 @@
+CompileError: 
+    at __tests__/template.marko:1:6
+    > 1 | <div|x|>
+        |      ^ Tag does not support parameters.
+      2 |   <div/>
+      3 | </div>

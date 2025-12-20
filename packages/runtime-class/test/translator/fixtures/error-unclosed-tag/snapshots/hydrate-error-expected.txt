@@ -1,0 +1,5 @@
+CompileError: 
+    at __tests__/template.marko:1:1
+    > 1 | <div>
+        | ^^^^^ Missing ending "div" tag
+      2 |   <span/>

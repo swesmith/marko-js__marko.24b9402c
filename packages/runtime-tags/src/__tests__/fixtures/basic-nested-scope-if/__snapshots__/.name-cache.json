@@ -1,0 +1,17 @@
+{
+  "vars": {
+    "props": {
+      "$_": "t",
+      "$init": "o",
+      "$$else_content__clickCount": "n",
+      "$$else_content__setup": "_",
+      "$$else_content": "c",
+      "$$if_content__clickCount__script": "r",
+      "$$if_content__clickCount": "e",
+      "$$if_content__setup": "i",
+      "$$if_content": "a",
+      "$$if": "m",
+      "$$clickCount": "s"
+    }
+  }
+}

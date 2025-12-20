@@ -1,0 +1,12 @@
+{
+  "vars": {
+    "props": {
+      "$_": "t",
+      "$init": "o",
+      "$$value__OR__dummy": "m",
+      "$$value": "r",
+      "$$count__script": "i",
+      "$$count": "n"
+    }
+  }
+}

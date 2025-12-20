@@ -1,0 +1,8 @@
+CompileError: 
+    at __tests__/template.marko:2:10
+      1 | <custom-tag>
+    > 2 |   <@test(a, b, { c })>
+        |          ^^^^^^^^^^^ Tag does not support arguments.
+      3 |     Hi
+      4 |   </@test>
+      5 | </custom-tag>

@@ -1,0 +1,8 @@
+static let sideEffect = 3
+
+let/count=0
+
+define/MyThing
+  -- ${count} ${sideEffect++}
+
+button onClick() { count++ } content=(count, MyThing)

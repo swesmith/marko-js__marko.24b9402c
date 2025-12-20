@@ -1,0 +1,12 @@
+{
+  "vars": {
+    "props": {
+      "$_": "t",
+      "$init": "o",
+      "$$clickCount__script": "m",
+      "$$clickCount": "r",
+      "$$lastCount": "e",
+      "$$lastCount2": "_"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+class {}
+
+<div key="root">
+    <h1>Nested components:</h1>
+    <if(input.letters)>
+        <for|letter| of=input.letters>
+            <hello value=letter key=letter/>
+        </for>
+    </if>
+</div>

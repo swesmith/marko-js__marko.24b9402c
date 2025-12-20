@@ -1,0 +1,5 @@
+CompileError: 
+    at __tests__/template.marko:1:4
+    > 1 | <${}/>
+        |    ^ Invalid placeholder, the expression cannot be missing
+      2 |

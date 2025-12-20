@@ -1,0 +1,6 @@
+CompileError: 
+    at __tests__/template.marko:2:6
+      1 | import a from "b";
+    > 2 |  <div/>
+        |      ^ Unexpected token, expected ","
+      3 |

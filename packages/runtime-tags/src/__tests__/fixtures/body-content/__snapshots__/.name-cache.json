@@ -1,0 +1,20 @@
+{
+  "vars": {
+    "props": {
+      "$_": "t",
+      "$init": "n",
+      "$$attrs__script": "o",
+      "$$attrs": "r",
+      "$$dynamicTag": "_",
+      "$$content": "c",
+      "$$input": "e",
+      "$$FancyButton_content__clickCount": "s",
+      "$$FancyButton_content__setup": "m",
+      "$$FancyButton_content": "a",
+      "$$clickCount_closure": "i",
+      "$$clickCount": "u",
+      "$$onClick": "f",
+      "$$clickCount__closure": "g"
+    }
+  }
+}

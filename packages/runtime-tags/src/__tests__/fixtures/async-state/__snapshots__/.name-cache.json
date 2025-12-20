@@ -1,0 +1,20 @@
+{
+  "vars": {
+    "props": {
+      "$_": "t",
+      "$init": "o",
+      "$resolveAfter": "r",
+      "$$await_content__value": "_",
+      "$$await_content__$params": "c",
+      "$$await_content": "e",
+      "$$try_content__await": "n",
+      "$$try_content__clickCount": "m",
+      "$$clickCount_closure": "s",
+      "$$clickCount__script": "a",
+      "$$clickCount": "i",
+      "$$clickCount__closure": "l",
+      "$$try_content__await_promise": "u",
+      "$resolveAfterNext": "p"
+    }
+  }
+}

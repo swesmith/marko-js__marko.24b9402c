@@ -1,0 +1,6 @@
+CompileError: 
+    at __tests__/template.marko:1:2
+    > 1 | <for|x|>
+        |  ^^^ Invalid 'for' tag, missing an 'of', 'in' or 'to' attribute.
+      2 |   <div/>
+      3 | </for>

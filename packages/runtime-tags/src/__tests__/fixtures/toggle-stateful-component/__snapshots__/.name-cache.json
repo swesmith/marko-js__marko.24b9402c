@@ -1,0 +1,17 @@
+{
+  "vars": {
+    "props": {
+      "$_": "t",
+      "$init": "n",
+      "$$input_onCount__OR__clickCount__script": "o",
+      "$$input_onCount__OR__clickCount": "e",
+      "$$clickCount": "r",
+      "$$input_onCount": "i",
+      "$$if_content__setup": "c",
+      "$$if_content__onCount": "s",
+      "$$if_content": "u",
+      "$$if": "_",
+      "$$show": "m"
+    }
+  }
+}

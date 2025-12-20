@@ -1,0 +1,20 @@
+{
+  "vars": {
+    "props": {
+      "$_": "t",
+      "$init": "n",
+      "$$name__OR__write__script": "o",
+      "$$name__OR__write": "r",
+      "$$name": "_",
+      "$$write$1": "e",
+      "$$for_content__setup": "s",
+      "$$for_content__write": "c",
+      "$$for_content__item": "i",
+      "$$for_content__$params": "a",
+      "$$for_content": "m",
+      "$$for": "l",
+      "$$items__script": "u",
+      "$$items": "f"
+    }
+  }
+}

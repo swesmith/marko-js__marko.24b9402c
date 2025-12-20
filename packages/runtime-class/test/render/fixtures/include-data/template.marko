@@ -1,0 +1,17 @@
+import IncludeTarget from "./include-target.marko"
+
+<${IncludeTarget}
+    ...{
+        name: "Frank"
+    }
+    count=20/>
+<${IncludeTarget} ...{
+    name: "Frank",
+    count: 20
+}/>
+<${IncludeTarget}
+    ...{
+        name: "Frank",
+        count: 10
+    }
+    count=20/>

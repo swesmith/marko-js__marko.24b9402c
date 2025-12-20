@@ -1,0 +1,6 @@
+CompileError: 
+    at __tests__/template.marko:1:15
+    > 1 | <macro|stuff| name=1>
+        |               ^^^^^^ The 'name' attribute for 'macro' tags must be a string literal.
+      2 |   <div/>
+      3 | </macro>

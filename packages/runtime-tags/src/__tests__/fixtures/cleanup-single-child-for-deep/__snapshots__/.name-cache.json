@@ -1,0 +1,29 @@
+{
+  "vars": {
+    "props": {
+      "$_": "o",
+      "$init": "_",
+      "$$name__OR__write__script": "t",
+      "$$name__OR__write": "n",
+      "$$name": "r",
+      "$$write$1": "c",
+      "$$for_content2__setup": "e",
+      "$$for_content2__write": "i",
+      "$$for_content2__outerItem__OR__middleItem": "s",
+      "$$for_content2__outerItem": "l",
+      "$$for_content2__middleItem": "d",
+      "$$for_content2__$params": "f",
+      "$$for_content2": "a",
+      "$$for_content__setup": "m",
+      "$$for_content__write": "u",
+      "$$for_content__outerItem": "v",
+      "$$for_content__for": "g",
+      "$$for_content__items": "$",
+      "$$for_content__$params": "b",
+      "$$for_content": "p",
+      "$$for": "D",
+      "$$items__script": "h",
+      "$$items": "k"
+    }
+  }
+}

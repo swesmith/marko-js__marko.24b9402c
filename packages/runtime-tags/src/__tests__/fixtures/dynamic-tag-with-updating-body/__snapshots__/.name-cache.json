@@ -1,0 +1,14 @@
+{
+  "vars": {
+    "props": {
+      "$_": "t",
+      "$init": "n",
+      "$$count__script": "o",
+      "$$count": "i",
+      "$$tagName_content": "c",
+      "$$dynamicTag": "m",
+      "$$tagName__script": "r",
+      "$$tagName": "_"
+    }
+  }
+}

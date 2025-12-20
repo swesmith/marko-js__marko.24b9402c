@@ -1,0 +1,14 @@
+{
+  "vars": {
+    "props": {
+      "$_": "t",
+      "$init": "o",
+      "$$sometimesBar": "r",
+      "$$bar__OR__baz__script": "i",
+      "$$bar__OR__baz": "_",
+      "$$bar": "a",
+      "$$sometimesBaz": "m",
+      "$$baz": "n"
+    }
+  }
+}

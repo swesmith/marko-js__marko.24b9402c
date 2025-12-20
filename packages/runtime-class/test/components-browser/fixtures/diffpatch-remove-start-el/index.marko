@@ -1,0 +1,12 @@
+class {
+    onCreate() {
+        this.state = {
+            showHeader: true
+        };
+    }
+}
+
+<if(state.showHeader)>
+    <h1>Header</h1>
+</if>
+<div>Body</div>

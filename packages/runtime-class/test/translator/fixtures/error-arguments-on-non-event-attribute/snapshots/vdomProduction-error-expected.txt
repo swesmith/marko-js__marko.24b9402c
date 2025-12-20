@@ -1,0 +1,4 @@
+CompileError: 
+    at __tests__/template.marko:1:6
+    > 1 | <div hello('a')/>
+        |      ^^^^^^^^^^ Unsupported arguments on the "hello" attribute.

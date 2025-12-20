@@ -1,0 +1,8 @@
+<if(typeof input.renderBody === "string")>${input.renderBody}</if>
+<else>
+    <${input.renderBody}
+        ...{
+            name: "Frank"
+        }
+        age=10/>
+</else>

@@ -1,0 +1,9 @@
+CompileError: 
+    at __tests__/template.marko:7:9
+       5 |         </@header>
+       6 |
+    >  7 |         Body content
+         |         ^ Cannot have attribute tags and body content under a control flow tag.
+       8 |     </>
+       9 | </>
+      10 |

@@ -1,0 +1,5 @@
+CompileError: 
+    at __tests__/template.marko:1:5
+    > 1 | $ x..y();
+        |     ^ Unexpected token
+      2 | <div/>

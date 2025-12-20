@@ -1,0 +1,6 @@
+CompileError: 
+    at __tests__/template.marko:2:4
+      1 | <div>
+    > 2 |   <style { div { color: green; } }/>
+        |    ^^^^^ Style blocks must be at the root of your Marko template.
+      3 | </div>

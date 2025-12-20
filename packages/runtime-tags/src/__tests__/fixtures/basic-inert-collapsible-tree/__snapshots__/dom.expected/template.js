@@ -1,0 +1,12 @@
+export const $template = _comments_template;
+export const $walks = /* <comments> */`/${_comments_walks}&`;
+import { $setup as _comments, $input_comments as _comments_input_comments, $input_path as _comments_input_path, $template as _comments_template, $walks as _comments_walks } from "./tags/comments.marko";
+export function $setup($scope) {
+  _comments($scope["#childScope/0"]);
+}
+import * as _ from "@marko/runtime-tags/debug/dom";
+export const $input = /* @__PURE__ */_._const("input", $scope => {
+  _comments_input_comments($scope["#childScope/0"], $scope.input.comments);
+  _comments_input_path($scope["#childScope/0"], $scope.input.path);
+});
+export default /* @__PURE__ */_._template("__tests__/template.marko", $template, $walks, $setup, $input);

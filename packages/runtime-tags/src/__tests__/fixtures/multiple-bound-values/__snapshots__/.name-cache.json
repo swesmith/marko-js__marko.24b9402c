@@ -1,0 +1,18 @@
+{
+  "vars": {
+    "props": {
+      "$_": "t",
+      "$init": "o",
+      "$$count__script": "e",
+      "$$count$1": "r",
+      "$$input_count1__OR__input_count1Change": "_",
+      "$$input_count": "n",
+      "$$count2__script": "c",
+      "$$count2$1": "i",
+      "$$input_count2__OR__input_count2Change": "m",
+      "$$input_count2": "s",
+      "$$count": "u",
+      "$$count2": "l"
+    }
+  }
+}

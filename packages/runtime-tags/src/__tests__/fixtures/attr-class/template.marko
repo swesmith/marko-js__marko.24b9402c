@@ -1,0 +1,15 @@
+import CustomTag from "<custom-tag>";
+static const TestTag = CustomTag;
+
+<const/{ c, d }=input/>
+
+<div class=["a", { b: c, d }]/>
+<div class=["a", false, "b"]/>
+<div class="a b c"/>
+
+<custom-tag class=["a", { b: c, d }]/>
+<custom-tag class=["a", false, "b"]/>
+
+<${TestTag} class=["a", { b: c, d }]>
+  <@test class=["a", { b: c, d }]>Hello</@test>
+</>

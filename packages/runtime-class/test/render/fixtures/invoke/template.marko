@@ -1,0 +1,10 @@
+static function greeting(name, out) {
+    out.write("Hello " + name + "!");
+}
+
+<${{
+    render: greeting
+}} ..."Frank"/>
+<${{
+    render: greeting
+}} ..."John"/>

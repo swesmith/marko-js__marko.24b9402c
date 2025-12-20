@@ -1,0 +1,13 @@
+class {
+    onMount() {
+        window.listItemsComponent = this;
+    }
+}
+
+<ul key="root">
+    <for|option| of=input.options>
+        <li>
+            <a>${option}</a>
+        </li>
+    </for>
+</ul>

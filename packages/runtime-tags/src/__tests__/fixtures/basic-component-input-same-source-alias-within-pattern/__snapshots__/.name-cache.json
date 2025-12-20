@@ -1,0 +1,16 @@
+{
+  "vars": {
+    "props": {
+      "$_": "t",
+      "$init": "n",
+      "$$onClick__script": "o",
+      "$$onClick$1": "r",
+      "$$text": "e",
+      "$$textAlias": "m",
+      "$$value2": "c",
+      "$$clickCount": "i",
+      "$$onClick2": "s",
+      "$$onClick": "u"
+    }
+  }
+}

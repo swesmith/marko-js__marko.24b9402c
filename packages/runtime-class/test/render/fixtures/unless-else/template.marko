@@ -1,0 +1,16 @@
+---
+<if(!true)>A</if>
+<else>B</else> , <if(!false)>A</if>
+<else>B</else> , <if(!false)>A</if>
+<else-if(false)>B</else-if>
+<else>C</else> ,
+<if(!false)>
+    <div>A</div>
+</if>
+<else-if(false)>
+    <div>B</div>
+</else-if>
+<else>
+    <div>C</div>
+</else>
+---

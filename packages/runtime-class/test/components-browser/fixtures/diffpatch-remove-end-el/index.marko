@@ -1,0 +1,12 @@
+class {
+    onCreate() {
+        this.state = {
+            showFooter: true
+        };
+    }
+}
+
+<div>Body</div>
+<if(state.showFooter)>
+    <footer>Footer</footer>
+</if>

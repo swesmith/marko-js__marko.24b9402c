@@ -1,0 +1,7 @@
+CompileError: 
+    at __tests__/template.marko:4:2
+      2 | </if>
+      3 | <div/>
+    > 4 | <else>
+        |  ^^^^ Invalid 'else' tag, expected preceding 'if' or 'else-if' tag.
+      5 | </else>

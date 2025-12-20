@@ -1,0 +1,18 @@
+{
+  "vars": {
+    "props": {
+      "$_": "t",
+      "$init": "e",
+      "$$state__script": "n",
+      "$$state": "o",
+      "$$input_value__OR__input_valueChange": "_",
+      "$$input_value": "a",
+      "$$input_valueChange": "r",
+      "$$otherState__script": "c",
+      "$$otherState": "u",
+      "$$input": "l",
+      "$$source": "i",
+      "$$valueChange": "m"
+    }
+  }
+}

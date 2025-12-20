@@ -1,0 +1,16 @@
+{
+  "vars": {
+    "props": {
+      "$_": "t",
+      "$init": "o",
+      "$$if_content__count": "n",
+      "$$if_content__setup": "c",
+      "$$if_content": "i",
+      "$$if": "r",
+      "$$show__script": "_",
+      "$$show": "a",
+      "$$count__script": "m",
+      "$$count": "s"
+    }
+  }
+}

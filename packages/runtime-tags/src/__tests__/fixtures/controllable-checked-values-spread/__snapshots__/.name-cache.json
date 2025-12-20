@@ -1,0 +1,12 @@
+{
+  "vars": {
+    "props": {
+      "$_": "e",
+      "$init": "a",
+      "$$input__script": "t",
+      "$$input": "c",
+      "$$checkedValue__OR__checkedValueChange": "r",
+      "$$checkedValue": "u"
+    }
+  }
+}

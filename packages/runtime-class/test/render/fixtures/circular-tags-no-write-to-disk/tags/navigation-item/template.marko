@@ -1,0 +1,10 @@
+<ul>
+    <for|item| of=input.items>
+        <li>
+            <b>${item.label}</b>
+            <if(item.children)>
+                <navigation-item items=item.children/>
+            </if>
+        </li>
+    </for>
+</ul>

@@ -1,0 +1,24 @@
+{
+  "vars": {
+    "props": {
+      "$_": "t",
+      "$init": "_",
+      "$$if_content2__count__script": "n",
+      "$$if_content2__count": "o",
+      "$$if_content2__setup": "c",
+      "$$if_content2": "i",
+      "$$if_content__if": "r",
+      "$$if_content__inner__script": "e",
+      "$$if_content__inner": "u",
+      "$$if_content__setup": "a",
+      "$$if_content": "l",
+      "$$if": "m",
+      "$$outer__script": "s",
+      "$$outer": "f",
+      "$$inner": "b",
+      "$$count_closure": "k",
+      "$$count": "p",
+      "$$count__closure": "d"
+    }
+  }
+}

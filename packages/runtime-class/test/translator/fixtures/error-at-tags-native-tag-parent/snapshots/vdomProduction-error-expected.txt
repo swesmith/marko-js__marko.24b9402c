@@ -1,0 +1,9 @@
+CompileError: 
+    at __tests__/template.marko:3:6
+      1 | <div>
+      2 |
+    > 3 |     <@header class="my-header">
+        |      ^^^^^^^ @tags must be nested within another element.
+      4 |         Header content
+      5 |     </@header>
+      6 |

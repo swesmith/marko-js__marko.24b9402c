@@ -1,0 +1,15 @@
+{
+  "vars": {
+    "props": {
+      "$_": "t",
+      "$init": "o",
+      "$$onClick__script": "r",
+      "$$onClick$1": "m",
+      "$$mybutton_content__clickCount": "e",
+      "$$clickCount_closure": "n",
+      "$$clickCount": "c",
+      "$$onClick": "s",
+      "$$clickCount__closure": "_"
+    }
+  }
+}

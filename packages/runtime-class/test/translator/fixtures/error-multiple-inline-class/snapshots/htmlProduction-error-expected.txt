@@ -1,0 +1,9 @@
+CompileError: 
+    at __tests__/template.marko:7:1
+       5 | }
+       6 |
+    >  7 | class {
+         | ^^^^^ A Marko component can only have one top level class.
+       8 |   onMount() {
+       9 |
+      10 |   }

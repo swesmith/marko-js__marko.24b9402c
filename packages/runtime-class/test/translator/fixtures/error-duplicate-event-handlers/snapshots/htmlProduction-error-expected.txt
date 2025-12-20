@@ -1,0 +1,4 @@
+CompileError: 
+    at __tests__/template.marko:1:19
+    > 1 | <div onClick('a') onClick('b')/>
+        |                   ^^^^^^^^^^^^ Duplicate event handlers are not supported.

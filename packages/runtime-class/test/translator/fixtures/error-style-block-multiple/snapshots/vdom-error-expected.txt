@@ -1,0 +1,9 @@
+CompileError: 
+    at __tests__/template.marko:5:1
+      3 | }
+      4 |
+    > 5 | style {
+        | ^^^^^ A Marko file can only contain a single inline style block.
+      6 |   span { color: green }
+      7 | }
+      8 |

@@ -1,0 +1,14 @@
+{
+  "vars": {
+    "props": {
+      "$_": "t",
+      "$init": "o",
+      "$$falseChild_content__count__script": "r",
+      "$$falseChild_content__count": "m",
+      "$$falseChild_content__setup": "n",
+      "$$count_closure": "_",
+      "$$count": "e",
+      "$$count__closure": "c"
+    }
+  }
+}

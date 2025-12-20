@@ -1,0 +1,7 @@
+CompileError: 
+    at __tests__/template.marko:1:15
+    > 1 | class extends Test {
+        |               ^^^^ Component class cannot have a super class.
+      2 |   onCreate() {
+      3 |
+      4 |   }

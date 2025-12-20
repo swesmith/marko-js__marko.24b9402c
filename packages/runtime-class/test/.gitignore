@@ -1,0 +1,14 @@
+/node_modules
+/scratch.js
+
+*.actual.js
+*.actual.html
+
+*-actual*
+actual-*
+actual.*
+actualized-expected.html
+
+*.generated.*
+
+error.txt

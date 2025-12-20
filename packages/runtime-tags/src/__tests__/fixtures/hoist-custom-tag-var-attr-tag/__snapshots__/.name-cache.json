@@ -1,0 +1,10 @@
+{
+  "vars": {
+    "props": {
+      "$_": "r",
+      "$init": "o",
+      "$$_return": "t",
+      "$$what_content__setHtml": "n"
+    }
+  }
+}

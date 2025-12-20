@@ -1,0 +1,14 @@
+{
+  "vars": {
+    "props": {
+      "$_": "t",
+      "$init": "o",
+      "$$multipliedCount": "r",
+      "$$count__OR__multiplier": "c",
+      "$$count__script": "i",
+      "$$count": "m",
+      "$$multiplier__script": "n",
+      "$$multiplier": "_"
+    }
+  }
+}
