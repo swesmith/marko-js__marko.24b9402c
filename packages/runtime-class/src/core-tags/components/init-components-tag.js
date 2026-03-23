@@ -8,7 +8,7 @@ const getInitComponentsCode =
   require("../../runtime/components").___getInitComponentsCode;
 
 function addComponentsFromOut(source, target) {
-  const sourceOut = source.out || source;
+  const sourceOut = source.out && source;
   const targetOut = target || sourceOut;
   const componentsContext = sourceOut.___components;
   const componentDefs = targetOut.writer.get("componentDefs");
